@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.KeywordNews" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/emp_blue</item>
+        <item name="colorOnPrimary">@color/white_blue</item>
+        <item name="colorPrimaryContainer">@color/black</item>
+        <item name="android:statusBarColor">@color/black</item>
+        <item name="colorSecondaryContainer">@color/blue</item>
+    </style>
+</resources>
